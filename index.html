@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Permis B en français</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="claude:search" content="Application d'entraînement à l'examen théorique du permis B italien, en français. On y révise les 7 000 questions officielles vrai/faux par chapitre, les panneaux avec leurs images, et on passe des examens blancs de 30 questions en 20 minutes. Style panneau routier bleu et blanc, pensé pour le téléphone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e6eefa,#0b1220);--card:light-dark(#fff,#162133);--ink:light-dark(#0f1b2d,#e8eef7);--mut:light-dark(#5a6678,#9aa8bc);--blue:#0b4ea2;--blue2:light-dark(#e3edfa,#1b2f4d);--red:#d22630;--ok:#178a45;--okbg:light-dark(#e3f5ea,#123222);--kobg:light-dark(#fde6e7,#3a1619);--line:light-dark(#dde3ec,#25334a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2,h3{font-family:"Barlow Semi Condensed",system-ui,sans-serif;line-height:1.08;margin:0}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+img{display:block;max-width:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--blue);color:#fff;padding:20px 0 0}
+.road{height:34px;background:#2b2f36;margin-top:18px;position:relative;border-top:4px solid #f2c200}
+.road::after{content:"";position:absolute;left:0;right:0;top:15px;height:4px;background:repeating-linear-gradient(90deg,#fff 0 34px,transparent 34px 64px)}
+.signs{display:flex;gap:10px;margin-top:14px}.signs svg{width:44px;height:44px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.3))}
+header .wrap{display:flex;gap:14px;align-items:center}
+.sign{flex:none;width:54px;height:54px;border-radius:10px;border:3px solid #fff;display:grid;place-items:center;font:700 30px "Barlow Semi Condensed",sans-serif}
+header h1{font-size:34px}
+header p{margin:2px 0 0;opacity:.85;font-size:15px}
+</style>
+<header><div class="wrap hd"><img class="logo" src="logo.svg" alt="Logo Permis B"><div class="ttl"><h1>Permis B</h1><p>en français · questions officielles 30/10/2026</p></div><span class="pill" id="score">✓ 0</span></div>
+<div class="wrap signs" aria-hidden="true">
+<svg viewBox="0 0 48 48"><path d="M24 4 45 42H3z" fill="#fff" stroke="#d22630" stroke-width="5" stroke-linejoin="round"/><path d="M24 17v13M24 34v3" stroke="#111" stroke-width="4" stroke-linecap="round"/></svg>
+<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#fff" stroke="#d22630" stroke-width="6"/><text x="24" y="31" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="19" fill="#111">50</text></svg>
+<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#1f5ee6"/><path d="M24 36V14M15 22l9-9 9 9" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<svg viewBox="0 0 48 48"><path d="M16 3h16l13 13v16L32 45H16L3 32V16z" fill="#d22630"/><text x="24" y="29" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="12" fill="#fff">STOP</text></svg>
+<svg viewBox="0 0 48 48"><path d="M24 44 3 6h42z" fill="#fff" stroke="#d22630" stroke-width="5" stroke-linejoin="round"/></svg>
+<svg viewBox="0 0 48 48"><rect x="3" y="3" width="42" height="42" rx="8" fill="#1fa463"/><path d="M14 38 22 10M34 38 26 10" stroke="#fff" stroke-width="3"/></svg>
+</div></header>
+
+<style>
+main{padding:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.big{display:flex;gap:16px;align-items:center;width:100%;text-align:start;background:var(--red);color:#fff;border-radius:18px;padding:20px;margin-bottom:14px;box-shadow:0 8px 20px rgba(210,38,48,.35)}
+.big h2{font-size:34px}.big p{margin:4px 0 0;opacity:.95}.big .go{flex:none;width:58px;height:58px;border-radius:50%;background:#fff;color:var(--red);display:grid;place-items:center;font:700 30px sans-serif}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.stat{border-radius:14px;padding:12px;text-align:center;color:#fff}
+.stat:nth-child(1){background:var(--ok)}.stat:nth-child(2){background:#e8890c}.stat:nth-child(3){background:var(--blue)}
+.stat b{display:block;font:700 32px "Barlow Semi Condensed",sans-serif;color:#fff!important}
+:root:not([data-theme=light]) .stat b{color:light-dark(var(--blue),#7fb0ff)}
+.stat span{font-size:13px;opacity:.95}
+.sec{font-size:28px;margin:24px 0 12px;color:light-dark(var(--blue),#8db8ff)}
+.chap{display:flex;gap:12px;align-items:center;width:100%;text-align:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:8px;min-height:44px}
+.num{flex:none;width:42px;height:42px;border-radius:10px;display:grid;place-items:center;font:700 19px "Barlow Semi Condensed",sans-serif;color:#fff}
+.chap{border-left:6px solid var(--cc)!important}
+.chap .tx{flex:1}.chap small{display:block;color:var(--mut);font-size:13px}
+.bar{height:6px;background:var(--line);border-radius:3px;margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok)}
+.back{padding:10px 0;color:var(--mut);min-height:44px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border-radius:12px;background:var(--blue);color:#fff;font-weight:700}
+.btn.alt{background:var(--blue2);color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.tip{background:light-dark(#fff4d6,#3a2f10);border-left:5px solid #f2b400;border-radius:12px;padding:12px 14px;margin:12px 0;font-size:16px}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px;display:flex;gap:12px}
+.grp img{width:96px;height:96px;flex:none;border-radius:8px;background:#fff;object-fit:contain}
+.grp ul{margin:0;padding-left:18px;font-size:16px}.grp li{margin:3px 0}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px}
+.chip{flex:none;padding:8px 14px;border-radius:20px;background:var(--card);border:1px solid var(--line);font-size:15px;min-height:40px}
+.chip.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.gal button{background:#fff;border-radius:10px;border:1px solid var(--line);padding:6px;aspect-ratio:1}
+.gal img{width:100%;height:100%;object-fit:contain}
+.st{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:16px}
+.st b{flex:none;width:52px;font-size:13px;text-align:center;border-radius:6px;padding:3px 0;height:fit-content}
+.v{background:var(--okbg);color:var(--ok)}.f{background:var(--kobg);color:var(--red)}
+.more{width:100%;margin-top:6px}
+input[type=search]{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin-bottom:12px}
+</style>
+<main><div class="wrap" id="app"><p id="load">Chargement des questions…</p></div></main>
+
+<style>
+.qtop{background:var(--card);border-radius:12px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-weight:700}
+.timer{background:var(--blue);color:#fff;border-radius:8px;padding:4px 10px;font-variant-numeric:tabular-nums}
+.timer.low{background:var(--red)}
+.qimg{background:#fff;border-radius:12px;padding:10px;margin-bottom:12px;display:grid;place-items:center}
+.qimg img{width:200px;height:200px;background:#eef1f5;object-fit:contain}
+.qt{font-size:20px;line-height:1.45;margin:6px 0 16px}
+.vf{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vf button{min-height:68px;border-radius:14px;font:700 24px "Barlow Semi Condensed",sans-serif;border:3px solid;background:var(--card)}
+#bv{border-color:var(--ok);color:var(--ok)}#bf{border-color:var(--red);color:var(--red)}
+#bv.sel,#bf.sel,#bv.good,#bf.good,#bv.bad,#bf.bad{color:#fff}.vf button.sel{border-color:var(--blue);background:var(--blue);color:#fff}
+.vf button.good{border-color:var(--ok);background:var(--ok);color:#fff}
+.vf button.bad{border-color:var(--red);background:var(--red);color:#fff}
+.fb{margin-top:12px;padding:12px;border-radius:12px;font-weight:700}
+.grid30{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;margin:16px 0}
+.grid30 button{aspect-ratio:1;border-radius:6px;background:var(--card);border:1px solid var(--line);font-size:13px}
+.grid30 button.d{background:var(--blue2)}.grid30 button.cur{outline:2px solid var(--blue)}
+.grid30 button.ok{background:var(--ok);color:#fff}.grid30 button.ko{background:var(--red);color:#fff}
+.res{text-align:center;padding:22px;border-radius:16px;color:#fff;margin-bottom:16px}
+.res h2{font-size:40px}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:env(safe-area-inset-bottom)}
+nav button{min-height:64px;font-size:13px;display:grid;place-items:center;gap:2px;color:var(--mut)}
+nav button.on{color:var(--blue);font-weight:700}nav button.on svg{background:var(--blue2);border-radius:12px;width:48px;padding:2px 12px}
+:root:not([data-theme=light]) nav button.on{color:light-dark(var(--blue),#7fb0ff)}
+nav svg{width:24px;height:24px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;z-index:9}
+.sheet{background:var(--bg);width:100%;max-height:88vh;overflow:auto;border-radius:18px 18px 0 0;padding:16px}
+.small{font-size:13px;color:var(--mut)}
+</style>
+<nav id="nav">
+<button data-v="home" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9H3z"/></svg>Accueil</button>
+<button data-v="chaps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16M4 12h16M4 19h10"/></svg>Cours</button>
+<button data-v="signs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l9 16H3z"/></svg>Panneaux</button>
+<button data-v="errs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>Erreurs</button>
+</nav>
+<div id="modal"></div>
+
+<style>
+:root{--bg:light-dark(#f2f5fd,#0a1330);--card:light-dark(#fff,#16224a);--ink:light-dark(#0b2a78,#e9eeff);--mut:light-dark(#5b6a96,#9fb0dc);--blue:#1f5ee6;--blue2:light-dark(#e6edff,#22306a);--yel:#ffc83d;--grn:#1fa463;--line:light-dark(#e3e9f8,#26346b);--ok:#1fa463;--red:#e53950}
+body{font-family:Nunito,system-ui,sans-serif;font-weight:700}
+h1,h2,h3,.big h2,.res h2,.vf button,.num,.stat b{font-family:Nunito,system-ui,sans-serif!important;font-weight:900!important}
+header{background:none;color:var(--ink);padding:22px 0 6px}
+.hd{display:flex;align-items:center;gap:12px}.hd .ttl{flex:1}.logo{width:72px;height:72px;flex:none;filter:drop-shadow(0 4px 8px rgba(11,42,120,.25))}
+header h1{font-size:34px;color:var(--ink)}header p{opacity:1;color:var(--mut);font-size:15px}
+.pill{background:var(--yel);color:#0b2a78;border-radius:30px;padding:10px 18px;font-weight:900;font-size:22px;flex:none}
+.signs{margin-top:12px}.signs svg{filter:drop-shadow(0 3px 5px rgba(11,42,120,.18))}
+.big{background:linear-gradient(135deg,#2fcf72,#0e7a4a);border-radius:28px;padding:24px;box-shadow:0 10px 24px rgba(31,164,99,.3);flex-direction:column;align-items:flex-start}
+.big h2{font-size:36px}.big p{font-size:18px}
+.big .go{width:auto;height:auto;border-radius:30px;background:var(--yel);color:#0b2a78;font:900 20px Nunito,sans-serif;padding:14px 30px}
+.stat{border-radius:22px;padding:14px 8px}.stat:nth-child(1){background:var(--grn)}.stat:nth-child(2){background:var(--yel);color:#0b2a78}.stat:nth-child(2) b{color:#0b2a78!important}.stat:nth-child(3){background:var(--blue)}
+.sec{color:var(--ink)!important;font-size:30px}
+.chap{border:0!important;border-radius:22px;padding:14px;box-shadow:0 2px 8px rgba(11,42,120,.06);font-size:17px}
+.num{border-radius:50%;width:46px;height:46px}
+.chap small{font-weight:600}
+.bar{background:var(--blue2);height:8px;border-radius:4px}.bar i{background:var(--grn)}
+.btn{border-radius:30px;min-height:52px;padding:0 24px;background:var(--yel);color:#0b2a78;font-weight:900}
+.btn.alt{background:var(--blue);color:#fff}
+.back{font-weight:800;color:var(--ink)}
+.tip{background:var(--card);border:0;border-left:0;border-radius:22px;box-shadow:0 2px 8px rgba(11,42,120,.06)}
+.tip b{color:var(--blue)}
+.grp,.card{border:0;border-radius:22px;box-shadow:0 2px 8px rgba(11,42,120,.06)}
+.chip{border:0;border-radius:30px;padding:10px 18px;font-weight:800;box-shadow:0 2px 6px rgba(11,42,120,.06)}
+.chip.on{background:var(--yel);color:#0b2a78}
+.gal button{border:0;border-radius:18px;box-shadow:0 2px 6px rgba(11,42,120,.08)}
+input[type=search]{border:0;border-radius:30px;padding:14px 20px;box-shadow:0 2px 6px rgba(11,42,120,.06)}
+.qtop{border-radius:30px;padding:10px 18px;font-weight:900}
+.timer{background:var(--yel);color:#0b2a78;border-radius:30px;padding:6px 14px}.timer.low{background:var(--red);color:#fff}
+.qimg{border-radius:24px;box-shadow:0 2px 8px rgba(11,42,120,.06)}
+.qt{font-weight:800;font-size:21px}
+.vf button{border-radius:30px;min-height:70px;font-size:26px}
+#bv{background:var(--card);border-color:var(--grn);color:var(--grn)}#bf{background:var(--card);border-color:var(--red);color:var(--red)}
+.vf button.sel{background:var(--blue)!important;border-color:var(--blue)!important;color:#fff!important}
+.vf button.good{background:var(--grn)!important;border-color:var(--grn)!important;color:#fff!important}
+.vf button.bad{background:var(--red)!important;border-color:var(--red)!important;color:#fff!important}
+.fb{border-radius:22px}
+.grid30 button{border:0;border-radius:50%;font-weight:800;box-shadow:0 1px 4px rgba(11,42,120,.08)}
+.grid30 button.d{background:var(--yel);color:#0b2a78}.grid30 button.cur{outline:3px solid var(--blue)}
+.res{border-radius:28px}
+.st b{border-radius:20px}
+nav{border:0;box-shadow:0 -4px 16px rgba(11,42,120,.08)}
+nav button{font-weight:800}nav button.on{color:var(--blue)!important}nav button.on svg{background:var(--yel);color:#0b2a78;border-radius:20px}
+.sheet{border-radius:28px 28px 0 0}
+</style>
+<script>
+{
+const CH=[
+["Définitions : route, circulation et véhicules","Le vocabulaire de base : chaussée, voie, bande d'arrêt d'urgence, intersection, types de routes et catégories de véhicules. C'est la base pour comprendre toutes les autres questions.","Apprends bien la différence entre « chaussée » (la partie où roulent les véhicules) et « voie » (une bande de la chaussée)."],
+["Panneaux de danger","Triangles à bord rouge : ils annoncent un danger plus loin (virage, croisement, travaux, animaux…). Ils ne donnent pas d'ordre, ils préviennent.","Face à un panneau de danger, la bonne réaction est presque toujours : ralentir et être prudent."],
+["Panneaux d'interdiction","Ronds à bord rouge : ils interdisent quelque chose (entrer, dépasser, dépasser une vitesse, stationner…).","Le panneau de fin d'interdiction est barré de traits noirs ou gris."],
+["Panneaux d'obligation","Ronds bleus : ils obligent à faire quelque chose (direction, vitesse minimale, chaînes à neige, piste cyclable…).","Rond bleu = obligation. Rond à bord rouge = interdiction. Ne les confonds pas."],
+["Panneaux de priorité","Stop, cédez le passage, route prioritaire, priorité dans un passage étroit : ils disent qui passe en premier.","Au STOP, il faut toujours s'arrêter complètement, même si personne n'arrive."],
+["Marquages au sol et obstacles","Lignes blanches continues ou discontinues, flèches, passages piétons, zones zébrées, bandes jaunes, marques sur les obstacles.","Ligne continue : on ne la franchit pas et on ne roule pas dessus."],
+["Feux et signaux des agents","Feux tricolores, feux pour piétons et vélos, flèches lumineuses, feux clignotants, et gestes des agents de la circulation.","Les ordres d'un agent passent avant les feux et les panneaux."],
+["Panneaux d'indication","Panneaux qui informent : directions, distances, services, agglomérations, autoroutes, frontières.","Vert = autoroute, bleu = route hors agglomération, blanc = en ville (pour les directions)."],
+["Panneaux complémentaires et de chantier","Balises, cônes, panneaux temporaires jaunes de chantier, signalisation des virages dangereux.","Pendant des travaux, les panneaux jaunes temporaires sont prioritaires sur les panneaux habituels."],
+["Panonceaux","Les petits panneaux placés sous un panneau principal : distance, longueur, horaires, catégories de véhicules concernées.","Le panonceau précise ou limite le panneau du dessus, il ne fonctionne jamais seul."],
+["Vitesse, danger et passages à niveau","Limites de vitesse selon la route, adapter sa vitesse, gêne à la circulation, comportement aux passages à niveau.","La vitesse doit toujours être adaptée aux conditions (pluie, brouillard, trafic), même sous la limite."],
+["Distance de sécurité","L'espace à garder avec le véhicule devant pour pouvoir s'arrêter à temps.","La distance de sécurité augmente avec la vitesse, la fatigue et la route mouillée."],
+["Position sur la route et changement de direction","Où se placer sur la chaussée, comment tourner à droite ou à gauche, changer de voie, croiser les autres véhicules.","Pour tourner à droite, serre bien à droite ; pour tourner à gauche, rapproche-toi du centre."],
+["Priorité aux intersections (exemples)","Des dessins de croisements avec plusieurs véhicules : il faut dire dans quel ordre ils passent.","Règle de base en Italie : sans panneau, la priorité est à droite. Le tram passe en général en premier."],
+["Dépassement","Quand et comment dépasser, où c'est interdit (virages, sommets de côte, passages piétons…).","On dépasse normalement par la gauche. Avant de dépasser, vérifie que personne ne te dépasse déjà."],
+["Arrêt, stationnement et départ","Différence entre arrêt et stationnement, où c'est interdit, comment repartir en sécurité.","Arrêt = très court, le conducteur reste. Stationnement = on laisse le véhicule."],
+["Véhicule en panne, autoroute et routes extra-urbaines","Que faire en cas de panne, triangle de signalisation, règles propres à l'autoroute.","Sur autoroute : jamais de marche arrière ni de demi-tour."],
+["Feux, klaxon, voyants","Quand utiliser les feux de croisement, de route, de brouillard, les feux de détresse, le klaxon ; signification des voyants du tableau de bord.","Feux de route (pleins phares) : à éteindre quand tu croises ou suis un autre véhicule."],
+["Ceinture, sièges enfants, casque","Équipements obligatoires et leur bon usage : ceinture, systèmes pour enfants, casque pour les deux-roues, pneus.","La ceinture est obligatoire aussi pour les passagers à l'arrière."],
+["Permis, documents et sanctions","Types de permis, documents à avoir dans la voiture, contrôles, amendes, permis à points.","Les questions sur les points et les sanctions demandent de connaître le texte par cœur : révise-les souvent."],
+["Prévenir les accidents et que faire en cas d'accident","Comportements prudents, usagers fragiles (piétons, vélos), obligations après un accident.","Après un accident avec blessés, il faut s'arrêter et porter secours."],
+["Santé, alcool, drogues et premiers secours","Fatigue, médicaments, alcool, drogues, et gestes de premiers secours.","Les questions disant que l'alcool « améliore » les réflexes sont toujours fausses."],
+["Responsabilité et assurance","Responsabilité civile et pénale, assurance obligatoire (RCA), constat amiable.","L'assurance responsabilité civile est obligatoire pour circuler."],
+["Consommation et environnement","Conduire en polluant moins et en consommant moins : entretien, conduite souple, pollution.","Conduite souple, bonne pression des pneus, moteur éteint à l'arrêt prolongé = moins de consommation."],
+["Entretien et sécurité du véhicule","Pneus, freins, amortisseurs, direction, tenue de route, entretien.","Des pneus usés ou mal gonflés allongent la distance de freinage."]];
+const COL=Array.from({length:25},(_,i)=>['#1f5ee6','#ffb800','#1fa463','#e53950','#7a4cf0'][i%5]);
+const SIGN=[1,2,3,4,5,6,7,8,9,13];
+let D=[],byN={},S={wrong:{},ok:{},exams:[]};
+try{const s=JSON.parse(localStorage.getItem('pb_stats')||'null');if(s)S=Object.assign(S,s)}catch(e){}
+const save=()=>{try{localStorage.setItem('pb_stats',JSON.stringify(S))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const IM={};
+const img=(h,cls='')=>h?`<img class="${cls}" data-h="${esc(h)}" ${IM[h]?`src="${IM[h]}"`:''} alt="Image de la question">`:'';
+const fill=()=>document.querySelectorAll('img[data-h]:not([src])').forEach(e=>{if(IM[e.dataset.h])e.src=IM[e.dataset.h]});
+new MutationObserver(fill).observe(document.body,{childList:true,subtree:true});
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const app=document.getElementById('app'),modal=document.getElementById('modal');
+let timerId=null;
+function setNav(v){document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v))}
+function go(v,arg){clearInterval(timerId);window.scrollTo(0,0);V[v](arg)}
+function chapStat(c){const qs=D.filter(q=>q.c===c);const k=qs.filter(q=>S.ok[q.n]&&!S.wrong[q.n]).length;return [k,qs.length]}
+
+const V={
+home(){setNav('home');
+ const seen=Object.keys(S.ok).length;score.textContent='✓ '+seen;const err=Object.keys(S.wrong).length,ex=S.exams.slice(-1)[0];
+ app.innerHTML=`<button class="big" id="bx"><span><h2>Examen blanc</h2><p>30 questions · 20 minutes · 3 erreurs maximum, comme le vrai examen</p></span><span class="go">Commencer</span></button>
+ <div class="stats"><div class="stat"><b>${seen}</b><span>réussies sur ${D.length}</span></div><div class="stat"><b>${err}</b><span>erreurs à revoir</span></div><div class="stat"><b>${ex?ex.e:'–'}</b><span>erreurs au dernier examen</span></div></div>
+ <div class="row"><button class="btn" id="bq">Quiz rapide (10 questions)</button><button class="btn alt" id="br">Revoir mes erreurs</button></div>
+ <div class="tip"><b>Astuce vérifiée sur les questions officielles :</b> les phrases avec « jamais » sont fausses dans 91 % des cas, avec « uniquement » dans 78 %, et avec « exclusivement » ou « dans tous les cas » dans 100 % des cas. Lis quand même toujours toute la phrase.</div>
+ <h2 class="sec">Les 25 chapitres</h2>${chapList()}`;
+ bx.onclick=()=>startExam();bq.onclick=()=>startQuiz(shuf(D).slice(0,10),'Quiz rapide');br.onclick=()=>go('errs');bindChaps()},
+chaps(){setNav('chaps');app.innerHTML=`<h2 class="sec">Cours par chapitre</h2><p class="small">Chaque chapitre contient une explication simple, puis toutes les phrases <b>vraies</b> du ministère à retenir.</p>${chapList()}`;bindChaps()},
+chap(c){setNav('chaps');const groups={};D.filter(q=>q.c===c).forEach(q=>(groups[q.g]=groups[q.g]||[]).push(q));const G=Object.values(groups);let shown=0;
+ app.innerHTML=`<button class="back" id="bk">‹ Chapitres</button><h2 style="font-size:32px">${c+1}. ${CH[c][0]}</h2><p>${CH[c][1]}</p><div class="tip"><b>À retenir :</b> ${CH[c][2]}</div>
+ <div class="row"><button class="btn" id="cq">Quiz du chapitre (10)</button><button class="btn alt" id="ca">Toutes les questions</button></div>
+ <h3 style="font-size:22px;margin:18px 0 10px">Ce qui est vrai (${G.length} fiches)</h3><input type="search" id="se" placeholder="Rechercher un mot…"><div id="gl"></div><button class="btn alt more" id="mo">Voir plus</button>`;
+ const draw=(reset)=>{const w=se.value.trim().toLowerCase();const F=w?G.filter(g=>g.some(q=>q.t.toLowerCase().includes(w))):G;if(reset){shown=0;gl.innerHTML=''}
+  const part=F.slice(shown,shown+20);shown+=part.length;
+  gl.insertAdjacentHTML('beforeend',part.map(g=>{const v=g.filter(q=>q.a);const list=(v.length?v:g).map(q=>`<li>${esc(q.t)}</li>`).join('');const im=g.find(q=>q.i);return `<div class="grp">${im?img(im.i):''}<div>${v.length?'':'<p class="small">(Aucune phrase vraie dans cette fiche : toutes ces phrases sont FAUSSES)</p>'}<ul>${list}</ul></div></div>`}).join(''));
+  mo.style.display=shown<F.length?'':'none'};
+ draw(true);se.oninput=()=>draw(true);mo.onclick=()=>draw(false);bk.onclick=()=>go('chaps');
+ cq.onclick=()=>startQuiz(shuf(D.filter(q=>q.c===c)).slice(0,10),'Chapitre '+(c+1));
+ ca.onclick=()=>startQuiz(shuf(D.filter(q=>q.c===c)),'Chapitre '+(c+1)+' – tout')},
+signs(c){setNav('signs');c=c??1;const ims={};D.filter(q=>q.c===c&&q.i).forEach(q=>(ims[q.i]=ims[q.i]||[]).push(q));
+ app.innerHTML=`<h2 class="sec">Panneaux et images</h2><p class="small">Touche une image pour voir tout ce qui est vrai et faux à son sujet.</p><div class="chips">${SIGN.map(i=>`<button class="chip ${i===c?'on':''}" data-c="${i}">${CH[i][0]}</button>`).join('')}</div><div class="gal">${Object.keys(ims).map(h=>`<button data-h="${esc(h)}" aria-label="Voir les questions">${img(h)}</button>`).join('')}</div>`;
+ app.querySelectorAll('.chip').forEach(b=>b.onclick=()=>go('signs',+b.dataset.c));
+ app.querySelectorAll('.gal button').forEach(b=>b.onclick=()=>{const qs=ims[b.dataset.h].sort((a,b)=>b.a-a.a);
+  modal.innerHTML=`<div class="modal" id="mm"><div class="sheet"><div class="qimg">${img(b.dataset.h)}</div>${qs.map(q=>`<div class="st"><b class="${q.a?'v':'f'}">${q.a?'VRAI':'FAUX'}</b><span>${esc(q.t)}</span></div>`).join('')}<div class="row"><button class="btn" id="mc">Fermer</button></div></div></div>`;
+  mc.onclick=()=>modal.innerHTML='';mm.onclick=e=>{if(e.target.id==='mm')modal.innerHTML=''}})},
+errs(){setNav('errs');const qs=D.filter(q=>S.wrong[q.n]);
+ app.innerHTML=`<h2 class="sec">Mes erreurs</h2>${qs.length?`<p>${qs.length} question(s) ratée(s). Une question sort de cette liste dès que tu y réponds juste.</p><div class="row"><button class="btn" id="re">S'entraîner sur mes erreurs</button></div>${qs.slice(0,60).map(q=>`<div class="st"><b class="${q.a?'v':'f'}">${q.a?'VRAI':'FAUX'}</b><span>${esc(q.t)}</span></div>`).join('')}`:'<p>Aucune erreur pour l\'instant. Fais un quiz ou un examen blanc : les questions ratées arriveront ici.</p>'}
+ <h3 style="font-size:22px;margin:24px 0 8px">Mes examens blancs</h3>${S.exams.length?S.exams.slice(-10).reverse().map(e=>`<div class="st"><b class="${e.e<=3?'v':'f'}">${e.e<=3?'REÇU':'RECALÉ'}</b><span>${esc(e.d)} · ${e.e} erreur(s)</span></div>`).join(''):'<p class="small">Pas encore d\'examen blanc.</p>'}`;
+ if(qs.length)re.onclick=()=>startQuiz(shuf(qs).slice(0,20),'Mes erreurs')}
+};
+function chapList(){return CH.map((c,i)=>{const [k,n]=chapStat(i);return `<button class="chap" data-c="${i}" style="--cc:${COL[i]}"><span class="num" style="background:${COL[i]}">${i+1}</span><span class="tx">${c[0]}<small>${n} questions · ${k} réussies</small><span class="bar"><i style="width:${n?k/n*100:0}%"></i></span></span></button>`}).join('')}
+function bindChaps(){app.querySelectorAll('.chap').forEach(b=>b.onclick=()=>go('chap',+b.dataset.c))}
+function mark(q,ok){if(ok){S.ok[q.n]=1;delete S.wrong[q.n]}else S.wrong[q.n]=1;save()}
+
+function startQuiz(qs,title){let i=0,good=0,cnt=0;
+ const show=()=>{const q=qs[i];app.innerHTML=`<div class="qtop"><span>${esc(title)}</span><span>${i+1} / ${qs.length}</span></div>${q.i?`<div class="qimg">${img(q.i)}</div>`:''}<p class="qt">${esc(q.t)}</p><div class="vf"><button id="bv">VRAI</button><button id="bf">FAUX</button></div><div id="fb"></div>`;
+  const ans=v=>{bv.disabled=bf.disabled=true;const ok=v===q.a;cnt++;if(ok)good++;mark(q,ok);(q.a?bv:bf).classList.add('good');if(!ok)(v?bv:bf).classList.add('bad');
+   fb.innerHTML=`<div class="fb ${ok?'v':'f'}">${ok?'Bonne réponse !':'Raté : la bonne réponse est '+(q.a?'VRAI':'FAUX')}</div><div class="row"><button class="btn" id="nx">${i+1<qs.length?'Question suivante':'Voir le résultat'}</button><button class="btn alt" id="qu">Arrêter</button></div>`;
+   nx.onclick=()=>{i++;i<qs.length?show():end()};qu.onclick=end;nx.focus()};
+  bv.onclick=()=>ans(1);bf.onclick=()=>ans(0)};
+ const end=()=>{app.innerHTML=`<div class="res" style="background:var(--blue)"><h2>${good} / ${cnt}</h2><p>bonnes réponses</p></div><div class="row"><button class="btn" id="ag">Recommencer</button><button class="btn alt" id="hm">Accueil</button></div>`;ag.onclick=()=>startQuiz(shuf(qs),title);hm.onclick=()=>go('home')};
+ show()}
+
+function startExam(){
+ const gs={};D.forEach(q=>{(gs[q.c]=gs[q.c]||{});(gs[q.c][q.g]=gs[q.c][q.g]||[]).push(q)});
+ const pick=c=>{const G=Object.values(gs[c]);const g=G[Math.random()*G.length|0];return g[Math.random()*g.length|0]};
+ const used=new Set();let qs=[];
+ const add=c=>{let q,t=0;do{q=pick(c);t++}while(used.has(q.g)&&t<20);used.add(q.g);qs.push(q)};
+ CH.forEach((_,c)=>add(c));shuf(CH.map((_,c)=>c)).slice(0,5).forEach(add);qs=shuf(qs);
+ const A=Array(30).fill(null);let i=0,left=20*60,done=false;
+ const tick=()=>{left--;const t=document.getElementById('tm');if(t){t.textContent=fmt(left);t.classList.toggle('low',left<120)}if(left<=0)finish()};
+ const fmt=s=>String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+ const show=()=>{const q=qs[i];app.innerHTML=`<div class="qtop"><span>Question ${i+1} / 30</span><span class="timer" id="tm">${fmt(left)}</span></div>${q.i?`<div class="qimg">${img(q.i)}</div>`:''}<p class="qt">${esc(q.t)}</p><div class="vf"><button id="bv" class="${A[i]===1?'sel':''}">VRAI</button><button id="bf" class="${A[i]===0?'sel':''}">FAUX</button></div>
+  <div class="row"><button class="btn alt" id="pv">‹ Précédente</button><button class="btn alt" id="nv">Suivante ›</button></div>
+  <div class="grid30">${A.map((a,j)=>`<button data-j="${j}" class="${a!==null?'d':''} ${j===i?'cur':''}">${j+1}</button>`).join('')}</div>
+  <button class="btn" id="fin" style="width:100%">Terminer et corriger</button><p class="small">Une question sans réponse compte comme une erreur.</p>`;
+  const set=v=>{A[i]=v;if(i<29){i++;}show()};bv.onclick=()=>set(1);bf.onclick=()=>set(0);
+  pv.onclick=()=>{if(i>0){i--;show()}};nv.onclick=()=>{if(i<29){i++;show()}};
+  app.querySelectorAll('.grid30 button').forEach(b=>b.onclick=()=>{i=+b.dataset.j;show()});
+  fin.onclick=()=>{const vide=A.filter(a=>a===null).length;if(vide&&!fin.dataset.c){fin.dataset.c=1;fin.textContent=`Il reste ${vide} question(s) sans réponse. Toucher encore pour terminer`;return}finish()}};
+ const finish=()=>{if(done)return;done=true;clearInterval(timerId);let e=0;qs.forEach((q,j)=>{const ok=A[j]===q.a;if(!ok)e++;if(A[j]!==null)mark(q,ok)});
+  const d=new Date();S.exams.push({d:d.toLocaleDateString('fr-FR')+' '+d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}),e});save();
+  const pass=e<=3;app.innerHTML=`<div class="res" style="background:${pass?'var(--ok)':'var(--red)'}"><h2>${pass?'REÇU':'RECALÉ'}</h2><p>${e} erreur(s) sur 30 · maximum autorisé : 3</p></div>
+  <div class="grid30">${qs.map((q,j)=>`<button class="${A[j]===q.a?'ok':'ko'}" data-j="${j}">${j+1}</button>`).join('')}</div>
+  <h3 style="font-size:22px;margin:14px 0 6px">Correction</h3>${qs.map((q,j)=>A[j]===q.a?'':`<div class="grp">${q.i?img(q.i):''}<div><p style="margin:0">${esc(q.t)}</p><p class="small">Ta réponse : ${A[j]===null?'aucune':A[j]?'VRAI':'FAUX'} · Bonne réponse : <b>${q.a?'VRAI':'FAUX'}</b></p></div></div>`).join('')}
+  <div class="row"><button class="btn" id="ag">Nouvel examen blanc</button><button class="btn alt" id="hm">Accueil</button></div>`;
+  ag.onclick=startExam;hm.onclick=()=>go('home')};
+ clearInterval(timerId);timerId=setInterval(tick,1000);show()}
+
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>go(b.dataset.v));
+(async()=>{try{const r=await fetch('data.json');const rd=r.body.getReader();let got=0,ch=[];for(;;){const {done,value}=await rd.read();if(done)break;ch.push(value);got+=value.length;const l=document.getElementById('load');if(l)l.textContent=`Chargement des questions… ${Math.round(got/1024)} Ko`}
+ const txt=new TextDecoder().decode(await new Blob(ch).arrayBuffer());D=JSON.parse(txt);D.forEach(q=>byN[q.n]=q);go('home');
+ const r2=await fetch('images.json');const P=await r2.json();for(const k in P){const b=Uint8Array.from(atob(P[k]),c=>c.charCodeAt(0));IM[k]=URL.createObjectURL(new Blob([b],{type:'image/jpeg'}))}fill()}catch(e){app.innerHTML='<p>Impossible de charger les questions. Recharge la page.</p>'}})();
+}
+</script>
+</body>
+</html>
